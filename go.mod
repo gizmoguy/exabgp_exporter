@@ -1,6 +1,6 @@
 module github.com/gizmoguy/exabgp_exporter
 
-go 1.26.11
+go 1.26.12
 
 require (
 	github.com/alecthomas/kingpin/v2 v2.4.0
